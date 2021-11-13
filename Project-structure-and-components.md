@@ -7,7 +7,7 @@ controllers - files defining endpoints interacting with the sensors
 
 
 Entities:
-CoffeeRecipe
-Coffee
-CoffeeMakerState {...}
-Log (CoffeeMakerState, at: timestamp)
+- CoffeeRecipe
+- CoffeeDrink
+- CoffeeMakerState {...}
+- Log (CoffeeMakerState, at: timestamp)
