@@ -5,3 +5,9 @@ controllers - files defining endpoints interacting with the sensors
 
   controllers ->  services -> repository - - via data definitions - > actual_db
 
+
+Entities:
+CoffeeRecipe
+Coffee
+CoffeeMakerState {...}
+Log (CoffeeMakerState, at: timestamp)
