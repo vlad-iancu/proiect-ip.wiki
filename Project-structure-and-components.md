@@ -11,3 +11,4 @@ Entities:
 - CoffeeDrink
 - CoffeeMakerState {...}
 - Log (CoffeeMakerState, at: timestamp)
+- PeriodicJob
