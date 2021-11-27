@@ -15,3 +15,9 @@ Entities:
 - CoffeeMakerState {...} //memory
 - Log (CoffeeMakerState, at: timestamp)
 - PeriodicJob
+
+Repositories:
+- Ingredient
+- Log
+- CoffeeRecipe
+- CoffeePreparation
