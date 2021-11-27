@@ -10,7 +10,7 @@ controllers - files defining endpoints interacting with the sensors
 
 Entities:
 - CoffeeRecipe
-- Ingredient (unit, nsme, available)
+- Ingredient (unit, name, available)
 - CoffeeDrink
 - CoffeeMakerState {...} //memory
 - Log (CoffeeMakerState, at: timestamp)
